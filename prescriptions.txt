@@ -1,0 +1,5 @@
+prescription_id,appointment_id,patient_id,doctor_id,date,medicines,notes
+1,2,2,2,11-05-2026,Cetirizine 10mg;Hydrocortisone Cream,Apply cream twice daily
+2,5,5,5,09-05-2026,Ibuprofen Syrup 5ml;Vitamin D Drops,Use syrup after meals
+3,8,3,2,07-05-2026,Fexofenadine 120mg;Calamine Lotion,Avoid dust and scratching
+4,10,5,3,06-05-2026,Sumatriptan 50mg;Magnesium Tablet,Rest in a dark room if headache starts

@@ -1,0 +1,7 @@
+-1,name,-1,gend,contact,password,.00
+1,Alina Farooq,29,F,03011223344,alina29,1900.00
+2,Hamza Saeed,41,M,03122334455,hamza41,1200.50
+3,Maham Yousuf,24,F,03233445566,maham24,7800.75
+4,Rayan Ahmed,36,M,03344556677,rayan36,950.00
+5,Noor Fatima,31,F,03455667788,noor31,4300.25
+6,Saad Imran,27,M,03066778899,saad27,2100.00
